@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace KeelteKool2.Controllers
 {
+    [Route("[controller]/[action]")]
     public class StudentsController : Controller
     {
         private readonly KeeltekoolV2Context _context;
@@ -16,7 +17,7 @@ namespace KeelteKool2.Controllers
             _context = context;
             _studentsServices = studentsServices;
         }
-
+        [HttpGet]
         public IActionResult Index()
         {
             var result = _context.Students

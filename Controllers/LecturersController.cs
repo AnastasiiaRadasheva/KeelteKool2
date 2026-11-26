@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace KeelteKool2.Controllers
 {
+    [Route("[controller]/[action]")]
     public class LecturersController : Controller
     {
         private readonly ILecturersServices _lecturersServices;
