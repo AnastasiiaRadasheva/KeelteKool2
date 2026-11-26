@@ -42,7 +42,6 @@ namespace KeelteKool2.Controllers
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(LanguageCourseCreateUpdateViewModel vm)
         {
             //kontrollime et vm ei oleks null
@@ -125,7 +124,6 @@ namespace KeelteKool2.Controllers
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Update(LanguageCourseCreateUpdateViewModel vm)
         {
             if (!ModelState.IsValid)

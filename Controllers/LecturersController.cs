@@ -42,7 +42,6 @@ namespace KeelteKool2.Controllers
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(LecturerCreateUpdateViewModel vm)
         {
             //kontrollime et vm ei oleks null
@@ -124,7 +123,6 @@ namespace KeelteKool2.Controllers
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Update(LecturerCreateUpdateViewModel vm)
         {
             if (!ModelState.IsValid)
@@ -177,7 +175,7 @@ namespace KeelteKool2.Controllers
 
         [HttpPost]
         [ActionName("DeleteConfirmed")]
-        [ValidateAntiForgeryToken]
+   
         public async Task<IActionResult> Delete(Guid id)
         {
             var lecturerToDelete = await _lecturersServices.Delete(new LectureDTO { Id = id });
